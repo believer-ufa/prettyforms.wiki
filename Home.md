@@ -1,1 +1,1 @@
-Welcome to the prettyforms wiki!
+Добро пожаловать в wiki-раздел библиотеки PrettyForms.
